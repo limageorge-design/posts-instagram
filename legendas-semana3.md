@@ -36,7 +36,7 @@ A mesa mais farta não vale nada se a paz não estiver sentada nela.
 ## TER 08/12
 Enquanto montamos a árvore, irmãos morrem por confessar Jesus.
 
-Na semana passada, o bispo de Pemba, no norte de Moçambique, relatou à fundação Ajuda à Igreja que Sofre que dois cristãos foram decapitados depois de declararem a sua fé a insurgentes. Na China, a polícia de Pequim interrompeu há poucos dias reuniões de uma igreja e confinou o seu líder num hotel. E a Missão Portas Abertas pede oração pelos 50 a 70 mil cristãos que, segundo suas estimativas, estão em campos de trabalho forçado na Coreia do Norte.
+Na semana passada, o bispo de Pemba, no norte de Moçambique, relatou à fundação Ajuda à Igreja que Sofre que dois cristãos foram decapitados depois de declararem a sua fé a insurgentes. Na China, a polícia de Pequim interrompeu recentemente reuniões de uma igreja e confinou o seu líder num hotel. E a Missão Portas Abertas pede oração pelos 50 a 70 mil cristãos que, segundo suas estimativas, estão em campos de trabalho forçado na Coreia do Norte.
 
 A Palavra nos manda não esquecer deles: "Lembrai-vos dos encarcerados, como se presos com eles; dos que sofrem maus-tratos, como se, com efeito, vós mesmos em pessoa fôsseis os maltratados." (Hebreus 13.3, ARA)
 
