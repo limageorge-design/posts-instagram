@@ -77,3 +77,21 @@ O Natal é a época do ano em que as pessoas estão mais abertas a ir à igreja.
 📩 Envie para o grupo da sua igreja.
 
 #natal #evangelismo #vemeve #cultodenatal #palavradedeus #cristaos #georgelima
+
+## DOM 20/12 (substitui a QUI 17/12, que não foi publicada por causa do veto)
+Vetado. E agora? O que acontece com a lei da Bíblia.
+
+O PL 4.606/2019, que proibia alterar o texto de publicações apresentadas como Bíblia Sagrada, foi vetado integralmente. Quem assinou foi o vice-presidente Geraldo Alckmin, no exercício da Presidência, e a decisão saiu no Diário Oficial de 16/12.
+
+Por que vetou: o governo alegou inconstitucionalidade e contrariedade ao interesse público. Para o Executivo, a lei levaria o Estado a interferir em questões religiosas, em prejuízo da liberdade e da diversidade de crenças.
+
+Os dois lados: quem defende o projeto, como o autor, deputado Pastor Sargento Isidório, quer proteger o texto sagrado de alterações. Quem pediu o veto, como a Anajure e o Instituto Brasileiro de Direito e Religião, temia que o Estado passasse a decidir quais igrejas e quais manuscritos valem.
+
+E agora: o Congresso vai votar o veto. Para derrubá-lo, são necessários 257 votos na Câmara e 41 no Senado. Se cair, a lei passa a valer. Se for mantido, o projeto é arquivado.
+
+O que não muda: "Passará o céu e a terra, porém as minhas palavras não passarão." (Mateus 24.35, ARA)
+
+👇 E você, o que pensa: o Congresso deve manter ou derrubar o veto? Opine com respeito.
+📩 Envie para quem acompanha esse assunto.
+
+#biblia #pl4606 #liberdadereligiosa #palavradedeus #igreja #cristaos #georgelima
