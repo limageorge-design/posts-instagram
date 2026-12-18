@@ -1,5 +1,5 @@
 # Tweet 03: Árvore não discute, dá fruto (Mateus 7.20)
-Feed: publicado em 18/12/2026, pedido do George.
+Feed e story: publicados em 18/12/2026, pedido do George.
 
 ---
 Árvore não discute. Árvore dá fruto.
