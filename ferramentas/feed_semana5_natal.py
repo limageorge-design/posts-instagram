@@ -232,12 +232,12 @@ def cover_photo_right(label, lines, sub, n_total, tag_i=1):
 def cover_photo_bottom(label, lines, sub, n_total):
     """foto no pulpito embaixo, titulo no alto"""
     bg = base([(520, 880, 760, NAVY2, 0.95), (470, 800, 330, (60, 95, 140), 0.38)])
-    wph = 1260
+    wph = 1160
     ph = PH_PUL.resize((wph, round(PH_PUL.height * wph / PH_PUL.width)), Image.LANCZOS)
     y0 = 1262 - ph.height + 6
-    bg.alpha_composite(ph, (-150, y0))
+    bg.alpha_composite(ph, (-60, y0))
     ys = np.arange(H)[:, None] / H * np.ones((1, W))
-    al = np.maximum(smooth((ys - 0.935) / 0.05), smooth((0.55 - ys) / 0.17))
+    al = smooth((ys - 0.935) / 0.05)  # sem degrade no alto: apagava a cabeca
     xs = np.arange(W) / W * np.ones((H, 1))
     al = np.maximum(al, smooth((xs - 0.80) / 0.2) * 0.85)
     bg.alpha_composite(layer(al))
